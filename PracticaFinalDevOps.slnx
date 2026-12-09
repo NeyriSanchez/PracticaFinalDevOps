@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HolaMundo.Tests/HolaMundo.Tests.csproj" />
+  <Project Path="HolaMundo.Web/HolaMundo.Web.csproj" />
+</Solution>
